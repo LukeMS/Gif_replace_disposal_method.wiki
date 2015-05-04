@@ -10,8 +10,10 @@ Sometimes when you make an animated gif with a transparent background (in my  ca
 Most of the the gif processing tools only allow you to chose from a reduced number of disposal methods that do not include the "Replace" method, thus creating the same buggy animated gifs.  
 Gimp, however, offers you the "Replace" method, so after changing it a single  file at a time, I've decided to compare the files binary/hex data. Having found the value of the proper method, and decided to create this script to do it for me.  
 
-Sample of a buggy gif with overlapping frames:
+***
+Sample of a buggy gif with overlapping frames:  
 ![Overlapping frames](http://i288.photobucket.com/albums/ll184/lucas_m_siqueira/axe_zpsq1ijmndg.gif)
 
-Sample of a working gif wth replacing frames:
+***
+Sample of a working gif wth replacing frames:  
 ![Replacing frames](http://i288.photobucket.com/albums/ll184/lucas_m_siqueira/axeb_zpsadfgzj4r.gif)
